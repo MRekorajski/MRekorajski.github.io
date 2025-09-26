@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moja Strona</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <header>
+    <h1>Moje Hobby</h1>
+    <nav>
+      <ul>
+        <li><a href="#hobby">Hobby</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <section id="hobby">
+    <h2>O moim hobby</h2>
+    <p>
+      Moim hobby jest opieka nad kotami. Uwielbiam obserwować ich zachowania, uczyć się o ich zwyczajach
+      i robić im zdjęcia. Koty są niezależne, a jednocześnie potrafią być bardzo towarzyskie.
+      Sprawiają, że każdy dzień staje się ciekawszy i pełen uśmiechu.
+    </p>
+  </section>
+
+  <section id="galeria">
+    <h2>Galeria</h2>
+    <div class="gallery">
+      <img src="kot1.jpg" alt="Zdjęcie 1" height="150px" width="150px">
+      <img src="kot2.jpg" alt="Zdjęcie 2" height="150px" width="150px">
+      <img src="kot3.jpg" alt="Zdjęcie 3" height="150px" width="150px">
+    </div>
+  </section>
+
+  <section id="kontakt">
+    <h2>Formularz kontaktowy</h2>
+    <form>
+      <label for="name">Imię:</label><br>
+      <input type="text" id="name" name="name" required><br><br>
+
+      <label for="email">E-mail:</label><br>
+      <input type="email" id="email" name="email" required><br><br>
+
+      <label for="message">Wiadomość:</label><br>
+      <textarea id="message" name="message" rows="5" required></textarea><br><br>
+
+      <button type="submit">Wyślij</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Autor: Marcin Rękorajski, klasa 5ti2 2025</p>
+  </footer>
+
+</body>
+</html>
